@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "LogicApp",
+      "path": "./LogicApp"
+    }
+  ],
+  "settings": {
+    "terminal.integrated.env.windows": {
+      "PATH": "C:\\Users\\arnule\\.azurelogicapps\\dependencies\\DotNetSDK;${env:PATH}"
+    },
+    "omnisharp.dotNetCliPaths": [
+      "C:\\Users\\arnule\\.azurelogicapps\\dependencies\\DotNetSDK"
+    ],
+    "azurite.location": ".azurite"
+  }
+}
